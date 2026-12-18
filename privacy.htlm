@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | nonyeobi-stack</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.7;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem;
+    }
+    h1, h2 { color: #38bdf8; margin-top: 1.5rem; }
+    p, li { color: #cbd5e1; }
+    a { color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <p><a href="index.html">&larr; Back to Portfolio</a></p>
+  <h1>Privacy Policy</h1>
+  <p><strong>Last Updated:</strong> December 2026</p>
+  <p>This Privacy Policy applies to all browser extensions and software published by <strong>nonyeobi-stack</strong>, including <em>Extension Manager Revival</em> and <em>Shopify Product Extractor</em>.</p>
+
+  <h2>1. Zero Data Collection</h2>
+  <p>We do not collect, store, transmit, or sell any personal data, browsing history, or user activity. All processing happens 100% locally inside your browser.</p>
+
+  <h2>2. Local Storage & Permissions</h2>
+  <ul>
+    <li><strong>Extension Manager Revival:</strong> Uses browser storage strictly to save your extension profiles and auto-switch rules locally on your device. Active tab URLs are checked in real time solely to trigger your rules and are never logged or sent externally.</li>
+    <li><strong>Shopify Product Extractor:</strong> Reads publicly visible product data on the active Shopify page only when you click "Scan Store" to generate your local CSV download.</li>
+  </ul>
+
+  <h2>3. Contact</h2>
+  <p>If you have questions or support requests, email <a href="mailto:nonyeobi64@gmail.com">nonyeobi64@gmail.com</a>.</p>
+</body>
+</html>
